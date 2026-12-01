@@ -14,11 +14,11 @@ x install kpt
 
 ## Code insight
 
-Total: **90,363** lines of code across **1038** files in the top 5 languages.
+Total: **90,388** lines of code across **1038** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 62,723 | 9,907 | 7,566 | 323 |
+| Go | 62,748 | 9,910 | 7,570 | 323 |
 | Yaml | 17,435 | 5,407 | 307 | 621 |
 | Svg | 4,526 | 5,981 | 0 | 57 |
 | Sh | 2,412 | 648 | 363 | 18 |
@@ -33,27 +33,27 @@ Total: **90,363** lines of code across **1038** files in the top 5 languages.
 ## Release
 
 - **Latest**: `api/v1.1.1-pre.3` (2026-11-06)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-11-30
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 1,912 · **Forks**: 281 · **Open issues**: 2,009 · **Contributors**: 137
+- **Stars**: 1,912 · **Forks**: 282 · **Open issues**: 2,010 · **Contributors**: 137
 
 ## Totals (cumulative)
 
-- **Releases**: 148 · **Merged PRs**: 2380 · **Open PRs**: 22 · **Closed issues**: 1748 · **Open issues**: 261 · **Commits**: 3209
+- **Releases**: 148 · **Merged PRs**: 2381 · **Open PRs**: 23 · **Closed issues**: 1748 · **Open issues**: 262 · **Commits**: 3210
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 20 | 14 | 2 | 7 | 18 |
-| last60d | 2026-10-01 | 7 | 43 | 19 | 8 | 15 | 51 |
-| 90d | 2026-09-01 | 10 | 72 | 22 | 19 | 19 | 80 |
-| last180d | 2026-06-03 | 24 | 165 | 22 | 45 | 40 | 169 |
-| 360d | 2025-12-05 | 35 | 253 | 22 | 82 | 65 | 360 |
-| last720d | 2024-12-10 | 39 | 320 | 22 | 114 | 84 | 539 |
+| 30d | 2026-11-01 | 5 | 21 | 15 | 2 | 8 | 19 |
+| last60d | 2026-10-02 | 7 | 44 | 20 | 8 | 16 | 52 |
+| 90d | 2026-09-02 | 10 | 70 | 23 | 17 | 20 | 81 |
+| last180d | 2026-06-04 | 24 | 163 | 23 | 37 | 31 | 170 |
+| 360d | 2025-12-06 | 35 | 254 | 23 | 82 | 66 | 361 |
+| last720d | 2024-12-11 | 39 | 321 | 23 | 114 | 85 | 540 |
 
 ## Release assets
 
@@ -76,6 +76,15 @@ Total: **90,363** lines of code across **1038** files in the top 5 languages.
 | [kpt_linux_arm64-1.0.1.tar.gz](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_arm64-1.0.1.tar.gz) | 17.3 MiB | `native/linux/arm64` |
 | [multiple.intoto.jsonl](https://github.com/kptdev/kpt/releases/download/v1.0.1/multiple.intoto.jsonl) | 17.5 KiB | `other` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/kpt). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.0.1` | ✅ latest |
+| Nix unstable | `1.0.0-beta55` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for kpt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kpt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +94,4 @@ Install metadata for kpt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T05:46:36Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T13:48:34Z._
