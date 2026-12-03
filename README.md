@@ -42,18 +42,18 @@ Total: **90,388** lines of code across **1038** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 148 · **Merged PRs**: 2382 · **Open PRs**: 25 · **Closed issues**: 1748 · **Open issues**: 263 · **Commits**: 3210
+- **Releases**: 148 · **Merged PRs**: 2382 · **Open PRs**: 26 · **Closed issues**: 1748 · **Open issues**: 263 · **Commits**: 3210
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 5 | 20 | 15 | 2 | 9 | 19 |
-| last60d | 2026-10-03 | 7 | 44 | 22 | 8 | 17 | 52 |
-| 90d | 2026-09-03 | 10 | 70 | 25 | 15 | 21 | 81 |
-| last180d | 2026-06-05 | 24 | 162 | 25 | 36 | 32 | 170 |
-| 360d | 2025-12-07 | 35 | 255 | 25 | 82 | 67 | 361 |
-| last720d | 2024-12-12 | 39 | 322 | 25 | 114 | 86 | 540 |
+| 30d | 2026-11-03 | 5 | 18 | 14 | 2 | 9 | 19 |
+| last60d | 2026-10-04 | 7 | 43 | 23 | 8 | 17 | 52 |
+| 90d | 2026-09-04 | 10 | 69 | 26 | 15 | 21 | 81 |
+| last180d | 2026-06-06 | 23 | 162 | 26 | 36 | 32 | 170 |
+| 360d | 2025-12-08 | 35 | 255 | 26 | 82 | 67 | 361 |
+| last720d | 2024-12-13 | 39 | 322 | 26 | 114 | 86 | 540 |
 
 ## Release assets
 
@@ -78,7 +78,7 @@ Total: **90,388** lines of code across **1038** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **10** distros on [repology.org](https://repology.org/project/kpt). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+Reported by **11** distros on [repology.org](https://repology.org/project/kpt). **2** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -94,4 +94,4 @@ Install metadata for kpt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T19:46:24Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:20:04Z._
