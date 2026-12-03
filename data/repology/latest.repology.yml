@@ -91,6 +91,17 @@
     - michael@faille.io
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kpt
+  visiblename: kpt
+  version: 1.0.0-beta55
+  origversion: 1.0.0-beta.55
+  status: outdated
+  summary: Automate Kubernetes Configuration Editing
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: kpt
   visiblename: kpt
