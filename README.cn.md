@@ -38,22 +38,22 @@ x install kpt
 
 ## 流行度
 
-- **Star**: 1,913 · **Fork**: 284 · **开放 issue**: 2,012 · **贡献者**: 142
+- **Star**: 1,913 · **Fork**: 283 · **开放 issue**: 2,018 · **贡献者**: 142
 
 ## 累计统计
 
-- **发布数**: 148 · **已合并 PR**: 2389 · **开放 PR**: 23 · **已关闭 issue**: 1753 · **开放 issue**: 259 · **提交数**: 3217
+- **发布数**: 148 · **已合并 PR**: 2389 · **开放 PR**: 23 · **已关闭 issue**: 1753 · **开放 issue**: 265 · **提交数**: 3217
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 16 | 13 | 4 | 8 | 16 |
-| last60d | 2026-10-09 | 5 | 49 | 20 | 7 | 14 | 53 |
-| 90d | 2026-09-09 | 10 | 74 | 22 | 17 | 17 | 79 |
-| last180d | 2026-06-11 | 23 | 165 | 23 | 38 | 25 | 167 |
-| 360d | 2025-12-13 | 35 | 261 | 23 | 85 | 64 | 368 |
-| last720d | 2024-12-18 | 39 | 329 | 23 | 117 | 84 | 547 |
+| 30d | 2026-11-09 | 1 | 16 | 13 | 4 | 14 | 16 |
+| last60d | 2026-10-10 | 5 | 48 | 20 | 7 | 20 | 53 |
+| 90d | 2026-09-10 | 10 | 74 | 22 | 17 | 22 | 79 |
+| last180d | 2026-06-12 | 23 | 165 | 23 | 37 | 31 | 167 |
+| 360d | 2025-12-14 | 35 | 261 | 23 | 85 | 70 | 368 |
+| last720d | 2024-12-19 | 39 | 329 | 23 | 117 | 90 | 547 |
 
 ## Release 资产
 
@@ -76,15 +76,6 @@ x install kpt
 | [kpt_linux_arm64-1.0.1.tar.gz](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_arm64-1.0.1.tar.gz) | 17.3 MiB | `native/linux/arm64` |
 | [multiple.intoto.jsonl](https://github.com/kptdev/kpt/releases/download/v1.0.1/multiple.intoto.jsonl) | 17.5 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kpt) 上共有 **11** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.0.1` | ✅ latest |
-| Nix unstable | `1.0.0-beta55` | ⚠️ outdated |
-
 ## 改进这些数据
 
 kpt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kpt` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -94,4 +85,4 @@ kpt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T09:29:45Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T09:09:05Z._
