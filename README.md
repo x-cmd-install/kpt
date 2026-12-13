@@ -48,12 +48,12 @@ Total: **89,826** lines of code across **1035** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 13 | 20 | 3 | 13 | 18 |
-| last60d | 2026-10-13 | 5 | 47 | 27 | 6 | 20 | 55 |
-| 90d | 2026-09-13 | 10 | 74 | 30 | 17 | 22 | 81 |
-| last180d | 2026-06-15 | 23 | 165 | 31 | 37 | 31 | 169 |
-| 360d | 2025-12-17 | 35 | 263 | 31 | 85 | 70 | 370 |
-| last720d | 2024-12-22 | 39 | 331 | 31 | 117 | 90 | 549 |
+| 30d | 2026-11-13 | 1 | 11 | 19 | 3 | 12 | 11 |
+| last60d | 2026-10-14 | 5 | 45 | 27 | 6 | 18 | 49 |
+| 90d | 2026-09-14 | 10 | 71 | 30 | 15 | 22 | 75 |
+| last180d | 2026-06-16 | 23 | 164 | 31 | 37 | 31 | 166 |
+| 360d | 2025-12-18 | 35 | 263 | 31 | 85 | 70 | 370 |
+| last720d | 2024-12-23 | 39 | 331 | 31 | 117 | 90 | 549 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kpt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:23:10Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T11:17:46Z._
