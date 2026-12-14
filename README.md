@@ -38,7 +38,7 @@ Total: **89,826** lines of code across **1035** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,915 · **Forks**: 283 · **Open issues**: 2,018 · **Contributors**: 142
+- **Stars**: 1,915 · **Forks**: 284 · **Open issues**: 2,018 · **Contributors**: 142
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **89,826** lines of code across **1035** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 11 | 19 | 3 | 12 | 11 |
-| last60d | 2026-10-14 | 5 | 45 | 27 | 6 | 18 | 49 |
-| 90d | 2026-09-14 | 10 | 71 | 30 | 15 | 22 | 75 |
-| last180d | 2026-06-16 | 23 | 164 | 31 | 37 | 31 | 166 |
-| 360d | 2025-12-18 | 35 | 263 | 31 | 85 | 70 | 370 |
-| last720d | 2024-12-23 | 39 | 331 | 31 | 117 | 90 | 549 |
+| 30d | 2026-11-14 | 1 | 10 | 19 | 3 | 12 | 11 |
+| last60d | 2026-10-15 | 5 | 43 | 27 | 6 | 17 | 49 |
+| 90d | 2026-09-15 | 10 | 69 | 30 | 13 | 22 | 75 |
+| last180d | 2026-06-17 | 23 | 163 | 31 | 37 | 31 | 166 |
+| 360d | 2025-12-19 | 35 | 262 | 31 | 85 | 70 | 370 |
+| last720d | 2024-12-24 | 39 | 331 | 31 | 117 | 90 | 549 |
 
 ## Release assets
 
@@ -76,6 +76,15 @@ Total: **89,826** lines of code across **1035** files in the top 5 languages.
 | [kpt_linux_arm64-1.0.1.tar.gz](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_arm64-1.0.1.tar.gz) | 17.3 MiB | `native/linux/arm64` |
 | [multiple.intoto.jsonl](https://github.com/kptdev/kpt/releases/download/v1.0.1/multiple.intoto.jsonl) | 17.5 KiB | `other` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/kpt). **2** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.0.1` | ✅ latest |
+| Nix unstable | `1.0.0-beta55` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for kpt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kpt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +94,4 @@ Install metadata for kpt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:17:46Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:01:42Z._
