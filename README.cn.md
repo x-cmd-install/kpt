@@ -14,12 +14,12 @@ x install kpt
 
 ## 代码洞察
 
-合计: **89,826** 行代码（覆盖前 5 种语言、共 **1035** 个文件）。
+合计: **90,166** 行代码（覆盖前 5 种语言、共 **1037** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 62,186 | 9,818 | 7,524 | 320 |
-| Yaml | 17,435 | 5,407 | 307 | 621 |
+| Go | 62,514 | 9,879 | 7,557 | 322 |
+| Yaml | 17,442 | 5,407 | 307 | 621 |
 | Svg | 4,526 | 5,981 | 0 | 57 |
 | Sh | 2,412 | 648 | 363 | 18 |
 | Sass | 1,297 | 72 | 142 | 19 |
@@ -32,49 +32,49 @@ x install kpt
 
 ## 发布
 
-- **最新版本**: `api/v1.1.1-pre.3` (2026-11-06)
-- **最近提交**: 2026-12-11
+- **最新版本**: `cli/v1.1.1` (2026-12-15)
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 1,915 · **Fork**: 284 · **开放 issue**: 2,018 · **贡献者**: 142
+- **Star**: 1,916 · **Fork**: 284 · **开放 issue**: 2,018 · **贡献者**: 142
 
 ## 累计统计
 
-- **发布数**: 148 · **已合并 PR**: 2391 · **开放 PR**: 31 · **已关闭 issue**: 1753 · **开放 issue**: 265 · **提交数**: 3219
+- **发布数**: 151 · **已合并 PR**: 2398 · **开放 PR**: 25 · **已关闭 issue**: 1753 · **开放 issue**: 265 · **提交数**: 3226
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 10 | 19 | 3 | 12 | 11 |
-| last60d | 2026-10-15 | 5 | 43 | 27 | 6 | 17 | 49 |
-| 90d | 2026-09-15 | 10 | 69 | 30 | 13 | 22 | 75 |
-| last180d | 2026-06-17 | 23 | 163 | 31 | 37 | 31 | 166 |
-| 360d | 2025-12-19 | 35 | 262 | 31 | 85 | 70 | 370 |
-| last720d | 2024-12-24 | 39 | 331 | 31 | 117 | 90 | 549 |
+| 30d | 2026-11-15 | 4 | 16 | 14 | 3 | 12 | 18 |
+| last60d | 2026-10-16 | 8 | 49 | 22 | 6 | 16 | 56 |
+| 90d | 2026-09-16 | 13 | 75 | 24 | 13 | 22 | 82 |
+| last180d | 2026-06-18 | 26 | 168 | 25 | 36 | 31 | 173 |
+| 360d | 2025-12-20 | 38 | 269 | 25 | 85 | 70 | 377 |
+| last720d | 2024-12-25 | 42 | 338 | 25 | 117 | 90 | 556 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/kptdev/kpt/releases/download/v1.0.1/checksums.txt) | 1.2 KiB | `other` |
-| [kpt_darwin_amd64](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_darwin_amd64) | 64.7 MiB | `native/darwin/x64` |
-| [kpt_darwin_amd64-1.0.1.tar.gz](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_darwin_amd64-1.0.1.tar.gz) | 19.8 MiB | `native/darwin/x64` |
-| [kpt_darwin_arm64](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_darwin_arm64) | 60.9 MiB | `native/darwin/arm64` |
-| [kpt_darwin_arm64-1.0.1.tar.gz](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_darwin_arm64-1.0.1.tar.gz) | 18.2 MiB | `native/darwin/arm64` |
-| [kpt_linux_amd64](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_amd64) | 63.3 MiB | `native/linux/x64` |
-| [kpt_linux_amd64-1.0.1.apk](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_amd64-1.0.1.apk) | 20.3 MiB | `native/linux/x64` |
-| [kpt_linux_amd64-1.0.1.deb](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_amd64-1.0.1.deb) | 19.4 MiB | `native/linux/x64` |
-| [kpt_linux_amd64-1.0.1.rpm](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_amd64-1.0.1.rpm) | 19.4 MiB | `native/linux/x64` |
-| [kpt_linux_amd64-1.0.1.tar.gz](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_amd64-1.0.1.tar.gz) | 19.4 MiB | `native/linux/x64` |
-| [kpt_linux_arm64](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_arm64) | 59.1 MiB | `native/linux/arm64` |
-| [kpt_linux_arm64-1.0.1.apk](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_arm64-1.0.1.apk) | 18.1 MiB | `native/linux/arm64` |
-| [kpt_linux_arm64-1.0.1.deb](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_arm64-1.0.1.deb) | 17.4 MiB | `native/linux/arm64` |
-| [kpt_linux_arm64-1.0.1.rpm](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_arm64-1.0.1.rpm) | 17.4 MiB | `native/linux/arm64` |
-| [kpt_linux_arm64-1.0.1.tar.gz](https://github.com/kptdev/kpt/releases/download/v1.0.1/kpt_linux_arm64-1.0.1.tar.gz) | 17.3 MiB | `native/linux/arm64` |
-| [multiple.intoto.jsonl](https://github.com/kptdev/kpt/releases/download/v1.0.1/multiple.intoto.jsonl) | 17.5 KiB | `other` |
+| [checksums.txt](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/checksums.txt) | 1.2 KiB | `other` |
+| [kpt_darwin_amd64](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_darwin_amd64) | 65.3 MiB | `native/darwin/x64` |
+| [kpt_darwin_amd64-1.1.1.tar.gz](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_darwin_amd64-1.1.1.tar.gz) | 19.8 MiB | `native/darwin/x64` |
+| [kpt_darwin_arm64](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_darwin_arm64) | 61.5 MiB | `native/darwin/arm64` |
+| [kpt_darwin_arm64-1.1.1.tar.gz](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_darwin_arm64-1.1.1.tar.gz) | 18.2 MiB | `native/darwin/arm64` |
+| [kpt_linux_amd64](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64) | 64.0 MiB | `native/linux/x64` |
+| [kpt_linux_amd64-1.1.1.apk](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64-1.1.1.apk) | 20.4 MiB | `native/linux/x64` |
+| [kpt_linux_amd64-1.1.1.deb](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64-1.1.1.deb) | 19.4 MiB | `native/linux/x64` |
+| [kpt_linux_amd64-1.1.1.rpm](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64-1.1.1.rpm) | 20.1 MiB | `native/linux/x64` |
+| [kpt_linux_amd64-1.1.1.tar.gz](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64-1.1.1.tar.gz) | 19.4 MiB | `native/linux/x64` |
+| [kpt_linux_arm64](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64) | 59.8 MiB | `native/linux/arm64` |
+| [kpt_linux_arm64-1.1.1.apk](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64-1.1.1.apk) | 18.1 MiB | `native/linux/arm64` |
+| [kpt_linux_arm64-1.1.1.deb](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64-1.1.1.deb) | 17.4 MiB | `native/linux/arm64` |
+| [kpt_linux_arm64-1.1.1.rpm](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64-1.1.1.rpm) | 17.9 MiB | `native/linux/arm64` |
+| [kpt_linux_arm64-1.1.1.tar.gz](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64-1.1.1.tar.gz) | 17.3 MiB | `native/linux/arm64` |
+| [multiple.intoto.jsonl](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/multiple.intoto.jsonl) | 17.3 KiB | `other` |
 
 ## 发行版状态
 
@@ -94,4 +94,4 @@ kpt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T12:01:45Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T18:00:25Z._
