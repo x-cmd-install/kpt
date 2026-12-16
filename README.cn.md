@@ -42,18 +42,18 @@ x install kpt
 
 ## 累计统计
 
-- **发布数**: 151 · **已合并 PR**: 2398 · **开放 PR**: 25 · **已关闭 issue**: 1753 · **开放 issue**: 265 · **提交数**: 3226
+- **发布数**: 151 · **已合并 PR**: 2398 · **开放 PR**: 26 · **已关闭 issue**: 1753 · **开放 issue**: 265 · **提交数**: 3226
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 4 | 16 | 14 | 3 | 12 | 18 |
-| last60d | 2026-10-16 | 8 | 49 | 22 | 6 | 16 | 56 |
-| 90d | 2026-09-16 | 13 | 75 | 24 | 13 | 22 | 82 |
-| last180d | 2026-06-18 | 26 | 168 | 25 | 36 | 31 | 173 |
-| 360d | 2025-12-20 | 38 | 269 | 25 | 85 | 70 | 377 |
-| last720d | 2024-12-25 | 42 | 338 | 25 | 117 | 90 | 556 |
+| 30d | 2026-11-16 | 4 | 16 | 15 | 3 | 12 | 18 |
+| last60d | 2026-10-17 | 8 | 49 | 22 | 6 | 16 | 56 |
+| 90d | 2026-09-17 | 13 | 74 | 25 | 13 | 22 | 82 |
+| last180d | 2026-06-19 | 24 | 168 | 26 | 36 | 31 | 173 |
+| 360d | 2025-12-21 | 38 | 269 | 26 | 85 | 70 | 377 |
+| last720d | 2024-12-26 | 42 | 338 | 26 | 117 | 90 | 556 |
 
 ## Release 资产
 
@@ -76,15 +76,6 @@ x install kpt
 | [kpt_linux_arm64-1.1.1.tar.gz](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64-1.1.1.tar.gz) | 17.3 MiB | `native/linux/arm64` |
 | [multiple.intoto.jsonl](https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/multiple.intoto.jsonl) | 17.3 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kpt) 上共有 **11** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.0.1` | ✅ latest |
-| Nix unstable | `1.0.0-beta55` | ⚠️ outdated |
-
 ## 改进这些数据
 
 kpt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kpt` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -94,4 +85,4 @@ kpt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T18:00:25Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T10:53:55Z._
