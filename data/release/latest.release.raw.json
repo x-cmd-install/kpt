@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1264,
       "digest": "sha256:78dc8f80d4993fc41ce8b9e2d025ee6bb903d1c8bd62ceb8385b73b813698785",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-15T16:56:07Z",
       "updated_at": "2026-12-15T16:56:07Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/checksums.txt"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 67072162,
       "digest": "sha256:920dbc548f49200d28932fa0e0a7bfc820179546797c22e55cddda5b04a27883",
-      "download_count": 23,
+      "download_count": 45,
       "created_at": "2026-12-15T16:56:01Z",
       "updated_at": "2026-12-15T16:56:04Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 62652578,
       "digest": "sha256:84fdec621bb27ff6ff2e2f8d8f314fd31d8ec05e9b5b4ec4af855985cd58e6db",
-      "download_count": 11,
+      "download_count": 20,
       "created_at": "2026-12-15T16:55:58Z",
       "updated_at": "2026-12-15T16:56:02Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64"
