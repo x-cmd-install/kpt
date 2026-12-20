@@ -14,9 +14,9 @@
   srcname: kpt-bin
   binname: kpt-bin
   visiblename: kpt-bin
-  version: 1.0.1
-  origversion: 1.0.1-1
-  status: outdated
+  version: 1.1.1
+  origversion: 1.1.1-1
+  status: newest
   summary: Automate Kubernetes Configuration Editing
   maintainers:
     - zxp19821005@aur
