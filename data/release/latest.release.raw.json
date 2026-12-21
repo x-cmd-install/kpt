@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1264,
       "digest": "sha256:78dc8f80d4993fc41ce8b9e2d025ee6bb903d1c8bd62ceb8385b73b813698785",
-      "download_count": 19,
+      "download_count": 22,
       "created_at": "2026-12-15T16:56:07Z",
       "updated_at": "2026-12-15T16:56:07Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/checksums.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 19078303,
       "digest": "sha256:dfdf30246ec9cd5c7dd2734163277434289e694c8825ada5d6cec2c159698b49",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-15T16:55:58Z",
       "updated_at": "2026-12-15T16:56:00Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_darwin_arm64-1.1.1.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 67072162,
       "digest": "sha256:920dbc548f49200d28932fa0e0a7bfc820179546797c22e55cddda5b04a27883",
-      "download_count": 125,
+      "download_count": 128,
       "created_at": "2026-12-15T16:56:01Z",
       "updated_at": "2026-12-15T16:56:04Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 20371110,
       "digest": "sha256:f84f0248a8fd190d85e1a7b00faf1837cf7cebfad89e24a3f325832cc61e5fb3",
-      "download_count": 163,
+      "download_count": 217,
       "created_at": "2026-12-15T16:56:02Z",
       "updated_at": "2026-12-15T16:56:03Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64-1.1.1.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 18187631,
       "digest": "sha256:d2b08f37a73877467ba87e71cfd2be472826c5a64ea561c30e4ca2e93fd50d7e",
-      "download_count": 54,
+      "download_count": 71,
       "created_at": "2026-12-15T16:56:02Z",
       "updated_at": "2026-12-15T16:56:03Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64-1.1.1.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 17766,
       "digest": "sha256:5e0a923a1c0902940685a8149bf255ff36060658e02d7dfed12f3abd4a1f5107",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-15T16:57:33Z",
       "updated_at": "2026-12-15T16:57:34Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/multiple.intoto.jsonl"
