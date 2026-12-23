@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1264,
       "digest": "sha256:78dc8f80d4993fc41ce8b9e2d025ee6bb903d1c8bd62ceb8385b73b813698785",
-      "download_count": 24,
+      "download_count": 26,
       "created_at": "2026-12-15T16:56:07Z",
       "updated_at": "2026-12-15T16:56:07Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 20764529,
       "digest": "sha256:be07ac4c99be347b17167cd50ed753ab764a357a2c56c62e693ce9c1daada014",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-15T16:56:03Z",
       "updated_at": "2026-12-15T16:56:04Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_darwin_amd64-1.1.1.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 67072162,
       "digest": "sha256:920dbc548f49200d28932fa0e0a7bfc820179546797c22e55cddda5b04a27883",
-      "download_count": 133,
+      "download_count": 152,
       "created_at": "2026-12-15T16:56:01Z",
       "updated_at": "2026-12-15T16:56:04Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 20371110,
       "digest": "sha256:f84f0248a8fd190d85e1a7b00faf1837cf7cebfad89e24a3f325832cc61e5fb3",
-      "download_count": 234,
+      "download_count": 243,
       "created_at": "2026-12-15T16:56:02Z",
       "updated_at": "2026-12-15T16:56:03Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_amd64-1.1.1.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 62652578,
       "digest": "sha256:84fdec621bb27ff6ff2e2f8d8f314fd31d8ec05e9b5b4ec4af855985cd58e6db",
-      "download_count": 67,
+      "download_count": 77,
       "created_at": "2026-12-15T16:55:58Z",
       "updated_at": "2026-12-15T16:56:02Z",
       "browser_download_url": "https://github.com/kptdev/kpt/releases/download/cli/v1.1.1/kpt_linux_arm64"
