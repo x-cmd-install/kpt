@@ -14,11 +14,11 @@ x install kpt
 
 ## Code insight
 
-Total: **90,843** lines of code across **1039** files in the top 5 languages.
+Total: **90,950** lines of code across **1039** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 62,585 | 9,892 | 7,560 | 322 |
+| Go | 62,692 | 9,893 | 7,569 | 322 |
 | Yaml | 17,442 | 5,407 | 307 | 621 |
 | Svg | 4,526 | 5,981 | 0 | 57 |
 | Sh | 3,018 | 782 | 428 | 20 |
@@ -33,27 +33,27 @@ Total: **90,843** lines of code across **1039** files in the top 5 languages.
 ## Release
 
 - **Latest**: `cli/v1.1.1` (2026-12-15)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 1,916 · **Forks**: 286 · **Open issues**: 2,018 · **Contributors**: 143
+- **Stars**: 1,916 · **Forks**: 285 · **Open issues**: 2,018 · **Contributors**: 143
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 2402 · **Open PRs**: 26 · **Closed issues**: 1762 · **Open issues**: 256 · **Commits**: 3230
+- **Releases**: 151 · **Merged PRs**: 2403 · **Open PRs**: 25 · **Closed issues**: 1762 · **Open issues**: 256 · **Commits**: 3231
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 4 | 18 | 14 | 0 | 10 | 21 |
-| last60d | 2026-10-24 | 8 | 48 | 19 | 6 | 13 | 50 |
-| 90d | 2026-09-24 | 13 | 72 | 25 | 13 | 20 | 76 |
-| last180d | 2026-06-26 | 24 | 171 | 26 | 36 | 29 | 176 |
-| 360d | 2025-12-28 | 38 | 273 | 26 | 86 | 69 | 381 |
-| last720d | 2025-01-02 | 42 | 342 | 26 | 118 | 89 | 560 |
+| 30d | 2026-11-24 | 4 | 18 | 13 | 0 | 10 | 22 |
+| last60d | 2026-10-25 | 8 | 49 | 18 | 6 | 13 | 51 |
+| 90d | 2026-09-25 | 12 | 72 | 24 | 12 | 20 | 77 |
+| last180d | 2026-06-27 | 24 | 172 | 25 | 36 | 29 | 177 |
+| 360d | 2025-12-29 | 38 | 274 | 25 | 86 | 69 | 382 |
+| last720d | 2025-01-03 | 42 | 343 | 25 | 118 | 89 | 561 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kpt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T04:30:39Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T04:36:58Z._
