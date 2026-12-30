@@ -38,22 +38,22 @@ Total: **90,950** lines of code across **1039** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,917 · **Forks**: 286 · **Open issues**: 2,019 · **Contributors**: 143
+- **Stars**: 1,917 · **Forks**: 287 · **Open issues**: 2,020 · **Contributors**: 143
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 2403 · **Open PRs**: 30 · **Closed issues**: 1762 · **Open issues**: 257 · **Commits**: 3231
+- **Releases**: 151 · **Merged PRs**: 2403 · **Open PRs**: 31 · **Closed issues**: 1762 · **Open issues**: 258 · **Commits**: 3231
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 16 | 17 | 0 | 10 | 21 |
-| last60d | 2026-10-30 | 8 | 41 | 23 | 5 | 14 | 42 |
-| 90d | 2026-09-30 | 10 | 68 | 27 | 12 | 21 | 73 |
-| last180d | 2026-07-02 | 24 | 163 | 30 | 36 | 30 | 167 |
-| 360d | 2026-01-03 | 38 | 273 | 30 | 86 | 70 | 378 |
-| last720d | 2025-01-08 | 42 | 343 | 30 | 118 | 90 | 561 |
+| 30d | 2026-11-30 | 3 | 15 | 17 | 0 | 10 | 21 |
+| last60d | 2026-10-31 | 8 | 41 | 24 | 5 | 15 | 42 |
+| 90d | 2026-10-01 | 10 | 65 | 28 | 12 | 22 | 73 |
+| last180d | 2026-07-03 | 22 | 163 | 31 | 36 | 31 | 167 |
+| 360d | 2026-01-04 | 38 | 273 | 31 | 86 | 71 | 378 |
+| last720d | 2025-01-09 | 42 | 343 | 31 | 118 | 91 | 561 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kpt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T05:39:27Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T04:39:50Z._
