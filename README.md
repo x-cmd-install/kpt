@@ -42,18 +42,18 @@ Total: **90,950** lines of code across **1039** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 2403 · **Open PRs**: 31 · **Closed issues**: 1762 · **Open issues**: 258 · **Commits**: 3231
+- **Releases**: 151 · **Merged PRs**: 2403 · **Open PRs**: 32 · **Closed issues**: 1762 · **Open issues**: 258 · **Commits**: 3231
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 15 | 17 | 0 | 10 | 21 |
-| last60d | 2026-10-31 | 8 | 41 | 24 | 5 | 15 | 42 |
-| 90d | 2026-10-01 | 10 | 65 | 28 | 12 | 22 | 73 |
-| last180d | 2026-07-03 | 22 | 163 | 31 | 36 | 31 | 167 |
-| 360d | 2026-01-04 | 38 | 273 | 31 | 86 | 71 | 378 |
-| last720d | 2025-01-09 | 42 | 343 | 31 | 118 | 91 | 561 |
+| 30d | 2026-12-01 | 3 | 15 | 18 | 0 | 9 | 21 |
+| last60d | 2026-11-01 | 8 | 41 | 25 | 5 | 15 | 42 |
+| 90d | 2026-10-02 | 10 | 65 | 29 | 12 | 22 | 73 |
+| last180d | 2026-07-04 | 22 | 162 | 32 | 36 | 31 | 167 |
+| 360d | 2026-01-05 | 38 | 271 | 32 | 86 | 71 | 378 |
+| last720d | 2025-01-10 | 42 | 343 | 32 | 118 | 91 | 561 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for kpt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:39:50Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:44:58Z._
